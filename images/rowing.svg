@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="562" height="196" viewBox="0 0 562 196" data-as-of="2026-11-27" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" role="img" aria-label="Rowing: 330 rows in the last year">
-  <title>Rowing — 330 rows across 227 days in the last year</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="562" height="196" viewBox="0 0 562 196" data-as-of="2026-11-28" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" role="img" aria-label="Rowing: 332 rows in the last year">
+  <title>Rowing — 332 rows across 227 days in the last year</title>
   <style>
     .pulse { animation: pulse 2.4s ease-in-out infinite; }
     @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .55 } }
@@ -12,7 +12,7 @@
   </style>
   <rect x="0.5" y="0.5" width="561" height="195" rx="10" fill="#282a36" stroke="#ffd200"/>
   <text x="16" y="34" font-size="18" font-weight="bold" fill="#f40082">🚣 Rowing — last 365 days</text>
-  <text class="pulse" x="546" y="34" text-anchor="end" font-size="16" font-weight="bold" fill="#ffd200">🔥 137d · 137r</text>
+  <text class="pulse" x="546" y="34" text-anchor="end" font-size="16" font-weight="bold" fill="#ffd200">🔥 1d · 4r</text>
   <text x="26" y="58" font-size="9" fill="#9ba0b0">Dec</text>
   <text x="66" y="58" font-size="9" fill="#9ba0b0">Jan</text>
   <text x="116" y="58" font-size="9" fill="#9ba0b0">Feb</text>
@@ -25,7 +25,6 @@
   <text x="416" y="58" font-size="9" fill="#9ba0b0">Sep</text>
   <text x="456" y="58" font-size="9" fill="#9ba0b0">Oct</text>
   <text x="506" y="58" font-size="9" fill="#9ba0b0">Nov</text>
-  <rect class="cell" style="animation-delay:0ms" x="16" y="116" width="8" height="8" rx="2" fill="#3fbf63"><title>2025-11-28: rowed ×2</title></rect>
   <rect class="cell" style="animation-delay:0ms" x="16" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2025-11-29: rest day (streak held)</title></rect>
   <rect class="cell" style="animation-delay:14ms" x="26" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2025-11-30: rest day (streak held)</title></rect>
   <rect class="cell" style="animation-delay:14ms" x="26" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2025-12-01: rest day (streak held)</title></rect>
@@ -252,145 +251,146 @@
   <rect class="cell" style="animation-delay:448ms" x="336" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-10: rowed</title></rect>
   <rect class="cell" style="animation-delay:448ms" x="336" y="126" width="8" height="8" rx="2" fill="#363949"><title>2026-07-11: no row</title></rect>
   <rect class="cell" style="animation-delay:462ms" x="346" y="66" width="8" height="8" rx="2" fill="#363949"><title>2026-07-12: no row</title></rect>
-  <rect class="cell streak" style="animation-delay:462ms" x="346" y="76" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-07-13: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:462ms" x="346" y="86" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-14: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:462ms" x="346" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-15: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:462ms" x="346" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-16: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:462ms" x="346" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-17: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:462ms" x="346" y="126" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-18: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:476ms" x="356" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-07-19: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:476ms" x="356" y="76" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-20: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:476ms" x="356" y="86" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-07-21: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:476ms" x="356" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-22: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:476ms" x="356" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-23: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:476ms" x="356" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-24: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:476ms" x="356" y="126" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-25: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:490ms" x="366" y="66" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-07-26: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:490ms" x="366" y="76" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-07-27: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:490ms" x="366" y="86" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-07-28: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:490ms" x="366" y="96" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-07-29: rowed ×4</title></rect>
-  <rect class="cell streak" style="animation-delay:490ms" x="366" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-30: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:490ms" x="366" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-31: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:490ms" x="366" y="126" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-01: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:504ms" x="376" y="66" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-02: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:504ms" x="376" y="76" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-03: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:504ms" x="376" y="86" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-04: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:504ms" x="376" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-05: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:504ms" x="376" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-06: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:504ms" x="376" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-07: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:504ms" x="376" y="126" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-08: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:518ms" x="386" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-09: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:518ms" x="386" y="76" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-10: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:518ms" x="386" y="86" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-11: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:518ms" x="386" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-12: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:518ms" x="386" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-13: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:518ms" x="386" y="116" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-14: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:518ms" x="386" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-15: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:532ms" x="396" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-16: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:532ms" x="396" y="76" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-17: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:532ms" x="396" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-18: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:532ms" x="396" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-19: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:532ms" x="396" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-20: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:532ms" x="396" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-21: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:532ms" x="396" y="126" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-08-22: rowed ×3</title></rect>
-  <rect class="cell streak" style="animation-delay:546ms" x="406" y="66" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-23: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:546ms" x="406" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-24: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:546ms" x="406" y="86" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-25: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:546ms" x="406" y="96" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-26: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:546ms" x="406" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-27: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:546ms" x="406" y="116" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-08-28: rowed ×3</title></rect>
-  <rect class="cell streak" style="animation-delay:546ms" x="406" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-29: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:560ms" x="416" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-30: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:560ms" x="416" y="76" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-31: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:560ms" x="416" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-01: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:560ms" x="416" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-02: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:560ms" x="416" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-03: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:560ms" x="416" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-04: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:560ms" x="416" y="126" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-05: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:574ms" x="426" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-06: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:574ms" x="426" y="76" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-07: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:574ms" x="426" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-08: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:574ms" x="426" y="96" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-09: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:574ms" x="426" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-10: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:574ms" x="426" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-09-11: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:574ms" x="426" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-12: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:588ms" x="436" y="66" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-09-13: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:588ms" x="436" y="76" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-09-14: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:588ms" x="436" y="86" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-09-15: rowed ×4</title></rect>
-  <rect class="cell streak" style="animation-delay:588ms" x="436" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-09-16: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:588ms" x="436" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-09-17: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:588ms" x="436" y="116" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-18: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:588ms" x="436" y="126" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-19: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:602ms" x="446" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-20: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:602ms" x="446" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-21: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:602ms" x="446" y="86" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-09-22: rowed ×4</title></rect>
-  <rect class="cell streak" style="animation-delay:602ms" x="446" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-23: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:602ms" x="446" y="106" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-24: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:602ms" x="446" y="116" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-25: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:602ms" x="446" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-26: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:616ms" x="456" y="66" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-09-27: rowed ×4</title></rect>
-  <rect class="cell streak" style="animation-delay:616ms" x="456" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-28: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:616ms" x="456" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-29: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:616ms" x="456" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-30: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:616ms" x="456" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-01: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:616ms" x="456" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-02: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:616ms" x="456" y="126" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-10-03: rowed ×6</title></rect>
-  <rect class="cell streak" style="animation-delay:630ms" x="466" y="66" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-04: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:630ms" x="466" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-05: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:630ms" x="466" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-06: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:630ms" x="466" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-07: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:630ms" x="466" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-08: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:630ms" x="466" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-09: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:630ms" x="466" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-10: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:644ms" x="476" y="66" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-11: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:644ms" x="476" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-12: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:644ms" x="476" y="86" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-10-13: rowed ×3</title></rect>
-  <rect class="cell streak" style="animation-delay:644ms" x="476" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-14: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:644ms" x="476" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-15: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:644ms" x="476" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-16: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:644ms" x="476" y="126" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-17: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:658ms" x="486" y="66" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-18: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:658ms" x="486" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-19: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:658ms" x="486" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-20: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:658ms" x="486" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-21: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:658ms" x="486" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-22: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:658ms" x="486" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-23: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:658ms" x="486" y="126" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-10-24: rowed ×4</title></rect>
-  <rect class="cell streak" style="animation-delay:672ms" x="496" y="66" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-25: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:672ms" x="496" y="76" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-10-26: rowed ×3</title></rect>
-  <rect class="cell streak" style="animation-delay:672ms" x="496" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-27: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:672ms" x="496" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-28: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:672ms" x="496" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-29: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:672ms" x="496" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-30: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:672ms" x="496" y="126" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-10-31: rowed ×4</title></rect>
-  <rect class="cell streak" style="animation-delay:686ms" x="506" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-01: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:686ms" x="506" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-02: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:686ms" x="506" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-03: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:686ms" x="506" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-04: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:686ms" x="506" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-11-05: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:686ms" x="506" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-06: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:686ms" x="506" y="126" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-11-07: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:700ms" x="516" y="66" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-11-08: rowed ×5</title></rect>
-  <rect class="cell streak" style="animation-delay:700ms" x="516" y="76" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-11-09: rowed ×3</title></rect>
-  <rect class="cell streak" style="animation-delay:700ms" x="516" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-10: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:700ms" x="516" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-11: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:700ms" x="516" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-12: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:700ms" x="516" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-13: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:700ms" x="516" y="126" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-11-14: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:714ms" x="526" y="66" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-11-15: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:714ms" x="526" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-16: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:714ms" x="526" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-17: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:714ms" x="526" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-18: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:714ms" x="526" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-19: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:714ms" x="526" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-11-20: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:714ms" x="526" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-21: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:728ms" x="536" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-22: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:728ms" x="536" y="76" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-11-23: rowed ×2</title></rect>
-  <rect class="cell streak" style="animation-delay:728ms" x="536" y="86" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-11-24: rowed</title></rect>
-  <rect class="cell streak" style="animation-delay:728ms" x="536" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-25: rest day (streak held)</title></rect>
-  <rect class="cell streak" style="animation-delay:728ms" x="536" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-26: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:462ms" x="346" y="76" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-07-13: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:462ms" x="346" y="86" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-14: rowed</title></rect>
+  <rect class="cell" style="animation-delay:462ms" x="346" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-15: rowed</title></rect>
+  <rect class="cell" style="animation-delay:462ms" x="346" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-16: rowed</title></rect>
+  <rect class="cell" style="animation-delay:462ms" x="346" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-17: rowed</title></rect>
+  <rect class="cell" style="animation-delay:462ms" x="346" y="126" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-18: rowed</title></rect>
+  <rect class="cell" style="animation-delay:476ms" x="356" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-07-19: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:476ms" x="356" y="76" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-20: rowed</title></rect>
+  <rect class="cell" style="animation-delay:476ms" x="356" y="86" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-07-21: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:476ms" x="356" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-22: rowed</title></rect>
+  <rect class="cell" style="animation-delay:476ms" x="356" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-23: rowed</title></rect>
+  <rect class="cell" style="animation-delay:476ms" x="356" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-24: rowed</title></rect>
+  <rect class="cell" style="animation-delay:476ms" x="356" y="126" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-25: rowed</title></rect>
+  <rect class="cell" style="animation-delay:490ms" x="366" y="66" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-07-26: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:490ms" x="366" y="76" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-07-27: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:490ms" x="366" y="86" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-07-28: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:490ms" x="366" y="96" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-07-29: rowed ×4</title></rect>
+  <rect class="cell" style="animation-delay:490ms" x="366" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-30: rowed</title></rect>
+  <rect class="cell" style="animation-delay:490ms" x="366" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-07-31: rowed</title></rect>
+  <rect class="cell" style="animation-delay:490ms" x="366" y="126" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-01: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:504ms" x="376" y="66" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-02: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:504ms" x="376" y="76" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-03: rowed</title></rect>
+  <rect class="cell" style="animation-delay:504ms" x="376" y="86" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-04: rowed</title></rect>
+  <rect class="cell" style="animation-delay:504ms" x="376" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-05: rowed</title></rect>
+  <rect class="cell" style="animation-delay:504ms" x="376" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-06: rowed</title></rect>
+  <rect class="cell" style="animation-delay:504ms" x="376" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-07: rowed</title></rect>
+  <rect class="cell" style="animation-delay:504ms" x="376" y="126" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-08: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:518ms" x="386" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-09: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:518ms" x="386" y="76" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-10: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:518ms" x="386" y="86" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-11: rowed</title></rect>
+  <rect class="cell" style="animation-delay:518ms" x="386" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-12: rowed</title></rect>
+  <rect class="cell" style="animation-delay:518ms" x="386" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-13: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:518ms" x="386" y="116" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-14: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:518ms" x="386" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-15: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:532ms" x="396" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-16: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:532ms" x="396" y="76" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-17: rowed</title></rect>
+  <rect class="cell" style="animation-delay:532ms" x="396" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-18: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:532ms" x="396" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-19: rowed</title></rect>
+  <rect class="cell" style="animation-delay:532ms" x="396" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-20: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:532ms" x="396" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-21: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:532ms" x="396" y="126" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-08-22: rowed ×3</title></rect>
+  <rect class="cell" style="animation-delay:546ms" x="406" y="66" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-23: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:546ms" x="406" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-24: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:546ms" x="406" y="86" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-25: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:546ms" x="406" y="96" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-08-26: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:546ms" x="406" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-27: rowed</title></rect>
+  <rect class="cell" style="animation-delay:546ms" x="406" y="116" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-08-28: rowed ×3</title></rect>
+  <rect class="cell" style="animation-delay:546ms" x="406" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-29: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:560ms" x="416" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-08-30: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:560ms" x="416" y="76" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-08-31: rowed</title></rect>
+  <rect class="cell" style="animation-delay:560ms" x="416" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-01: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:560ms" x="416" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-02: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:560ms" x="416" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-03: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:560ms" x="416" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-04: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:560ms" x="416" y="126" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-05: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:574ms" x="426" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-06: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:574ms" x="426" y="76" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-07: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:574ms" x="426" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-08: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:574ms" x="426" y="96" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-09: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:574ms" x="426" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-10: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:574ms" x="426" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-09-11: rowed</title></rect>
+  <rect class="cell" style="animation-delay:574ms" x="426" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-12: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:588ms" x="436" y="66" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-09-13: rowed</title></rect>
+  <rect class="cell" style="animation-delay:588ms" x="436" y="76" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-09-14: rowed</title></rect>
+  <rect class="cell" style="animation-delay:588ms" x="436" y="86" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-09-15: rowed ×4</title></rect>
+  <rect class="cell" style="animation-delay:588ms" x="436" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-09-16: rowed</title></rect>
+  <rect class="cell" style="animation-delay:588ms" x="436" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-09-17: rowed</title></rect>
+  <rect class="cell" style="animation-delay:588ms" x="436" y="116" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-18: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:588ms" x="436" y="126" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-19: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:602ms" x="446" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-20: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:602ms" x="446" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-21: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:602ms" x="446" y="86" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-09-22: rowed ×4</title></rect>
+  <rect class="cell" style="animation-delay:602ms" x="446" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-23: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:602ms" x="446" y="106" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-24: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:602ms" x="446" y="116" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-09-25: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:602ms" x="446" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-26: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:616ms" x="456" y="66" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-09-27: rowed ×4</title></rect>
+  <rect class="cell" style="animation-delay:616ms" x="456" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-28: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:616ms" x="456" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-29: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:616ms" x="456" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-09-30: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:616ms" x="456" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-01: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:616ms" x="456" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-02: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:616ms" x="456" y="126" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-10-03: rowed ×6</title></rect>
+  <rect class="cell" style="animation-delay:630ms" x="466" y="66" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-04: rowed</title></rect>
+  <rect class="cell" style="animation-delay:630ms" x="466" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-05: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:630ms" x="466" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-06: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:630ms" x="466" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-07: rowed</title></rect>
+  <rect class="cell" style="animation-delay:630ms" x="466" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-08: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:630ms" x="466" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-09: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:630ms" x="466" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-10: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:644ms" x="476" y="66" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-11: rowed</title></rect>
+  <rect class="cell" style="animation-delay:644ms" x="476" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-12: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:644ms" x="476" y="86" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-10-13: rowed ×3</title></rect>
+  <rect class="cell" style="animation-delay:644ms" x="476" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-14: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:644ms" x="476" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-15: rowed</title></rect>
+  <rect class="cell" style="animation-delay:644ms" x="476" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-16: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:644ms" x="476" y="126" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-17: rowed</title></rect>
+  <rect class="cell" style="animation-delay:658ms" x="486" y="66" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-18: rowed</title></rect>
+  <rect class="cell" style="animation-delay:658ms" x="486" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-19: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:658ms" x="486" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-20: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:658ms" x="486" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-21: rowed</title></rect>
+  <rect class="cell" style="animation-delay:658ms" x="486" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-22: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:658ms" x="486" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-23: rowed</title></rect>
+  <rect class="cell" style="animation-delay:658ms" x="486" y="126" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-10-24: rowed ×4</title></rect>
+  <rect class="cell" style="animation-delay:672ms" x="496" y="66" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-25: rowed</title></rect>
+  <rect class="cell" style="animation-delay:672ms" x="496" y="76" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-10-26: rowed ×3</title></rect>
+  <rect class="cell" style="animation-delay:672ms" x="496" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-27: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:672ms" x="496" y="96" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-10-28: rowed</title></rect>
+  <rect class="cell" style="animation-delay:672ms" x="496" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-29: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:672ms" x="496" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-10-30: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:672ms" x="496" y="126" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-10-31: rowed ×4</title></rect>
+  <rect class="cell" style="animation-delay:686ms" x="506" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-01: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:686ms" x="506" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-02: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:686ms" x="506" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-03: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:686ms" x="506" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-04: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:686ms" x="506" y="106" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-11-05: rowed</title></rect>
+  <rect class="cell" style="animation-delay:686ms" x="506" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-06: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:686ms" x="506" y="126" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-11-07: rowed</title></rect>
+  <rect class="cell" style="animation-delay:700ms" x="516" y="66" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-11-08: rowed ×5</title></rect>
+  <rect class="cell" style="animation-delay:700ms" x="516" y="76" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-11-09: rowed ×3</title></rect>
+  <rect class="cell" style="animation-delay:700ms" x="516" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-10: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:700ms" x="516" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-11: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:700ms" x="516" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-12: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:700ms" x="516" y="116" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-13: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:700ms" x="516" y="126" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-11-14: rowed</title></rect>
+  <rect class="cell" style="animation-delay:714ms" x="526" y="66" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-11-15: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:714ms" x="526" y="76" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-16: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:714ms" x="526" y="86" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-17: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:714ms" x="526" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-18: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:714ms" x="526" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-19: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:714ms" x="526" y="116" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-11-20: rowed</title></rect>
+  <rect class="cell" style="animation-delay:714ms" x="526" y="126" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-21: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:728ms" x="536" y="66" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-22: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:728ms" x="536" y="76" width="8" height="8" rx="2" fill="#3fbf63"><title>2026-11-23: rowed ×2</title></rect>
+  <rect class="cell" style="animation-delay:728ms" x="536" y="86" width="8" height="8" rx="2" fill="#2f9e4f"><title>2026-11-24: rowed</title></rect>
+  <rect class="cell" style="animation-delay:728ms" x="536" y="96" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-25: rest day (streak held)</title></rect>
+  <rect class="cell" style="animation-delay:728ms" x="536" y="106" width="8" height="8" rx="2" fill="#ffd200"><title>2026-11-26: rest day (streak held)</title></rect>
   <rect class="cell" style="animation-delay:728ms" x="536" y="116" width="8" height="8" rx="2" fill="#363949"><title>2026-11-27: no row</title></rect>
-  <text class="fadein" x="16" y="162" font-size="12" fill="#f8f8f2">330 rows across 227 days · <tspan fill="#ffd200">Last streak: Jul 13 → Nov 26 · 137 days · 137 rows · bank 0</tspan></text>
+  <rect class="cell streak" style="animation-delay:728ms" x="536" y="126" width="8" height="8" rx="2" fill="#50fa7b"><title>2026-11-28: rowed ×4</title></rect>
+  <text class="fadein" x="16" y="162" font-size="12" fill="#f8f8f2">332 rows across 227 days · <tspan fill="#ffd200">Current streak: Nov 28 → Nov 28 · 1 days · 4 rows · bank 62</tspan></text>
   <rect x="16" y="172" width="8" height="8" rx="2" fill="#2f9e4f"/>
   <rect x="26" y="172" width="8" height="8" rx="2" fill="#3fbf63"/>
   <rect x="36" y="172" width="8" height="8" rx="2" fill="#50fa7b"/>
