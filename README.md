@@ -12,6 +12,8 @@ I build voice accessibility tooling, agentic infrastructure, and full-stack appl
 
 **Stack:** TypeScript · React · Next.js · Node.js · Vitest · Playwright · GitHub Actions · PostgreSQL · MongoDB · Supabase · Serverless
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=trillium&theme=0)](https://git-wrapped.com/profiles/trillium)
+
 <p>
 <img src="https://vps01.trilliumsmith.com/stats.svg" height="192" />
 <img alt="NirmalNaveen20 Top Languages" src="https://vps01.trilliumsmith.com/top-langs.svg" height="192px" />
