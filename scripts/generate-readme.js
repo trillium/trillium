@@ -90,15 +90,7 @@ function renderProjectList(projectData) {
     console.log(`  (benched, not rendered: ${benched.map((p) => p.id).join(', ')})`);
   }
 
-  const portfolio = renderProject(projectData.portfolio);
-  const rest = featured.map(renderProject).join('\n\n---\n\n');
-
-  return [
-    portfolio,
-    '\n---\n',
-    rest,
-    '\n_For more examples, please refer to the [Portfolio](https://trilliumsmith.com)_',
-  ].join('\n');
+  return `\n${featured.map(renderProject).join('\n\n---\n\n')}\n`;
 }
 
 // --- Main ---
