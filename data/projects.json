@@ -1,30 +1,49 @@
 {
   "_readme": "Project showcase registry. Set `featured: true` to show a project on the profile README, `false` to bench it. Order in this array = display order. Run `node scripts/generate-readme.js` (or let the GitHub Action do it) to re-render README.md. `image` is optional — projects without one render text-only.",
-  "portfolio": {
-    "id": "portfolio",
-    "name": "www.trilliumsmith.com",
-    "links": [
-      { "label": "Repo", "url": "https://github.com/trillium/trilliumsmith.com" },
-      { "label": "Live Site", "url": "https://trilliumsmith.com" }
-    ],
-    "image": {
-      "alt": "Screenshot of trilliumsmith.com",
-      "light": "https://github.com/user-attachments/assets/e9bc6e54-96fa-4fd7-877f-e7ab95898387",
-      "dark": "https://github.com/user-attachments/assets/d773d9e0-25b6-4888-9594-369cfaa8c9e4",
-      "href": "https://trilliumsmith.com"
-    },
-    "description": [],
-    "stack": [
-      { "name": "TypeScript", "url": "https://www.typescriptlang.org/" },
-      { "name": "NextJs", "url": "https://nextjs.org/" },
-      { "name": "Tailwind.css", "url": "https://tailwindcss.com/" },
-      { "name": "Netlify", "url": "https://www.netlify.com/" }
-    ]
-  },
   "projects": [
     {
-      "id": "parlay",
+      "id": "feedtack",
       "featured": true,
+      "name": "feedtack",
+      "role": "Creator",
+      "links": [
+        { "label": "Repo", "url": "https://github.com/trillium/feedtack" },
+        { "label": "npm", "url": "https://www.npmjs.com/package/feedtack" }
+      ],
+      "description": [
+        "Drop-in React feedback overlay. Click anywhere on a page, drop a pin on a specific element, leave a note — feedtack emits a structured JSON payload complete enough for an LLM to attempt a first-pass fix before it touches a developer's queue. 20+ versions shipped, in production use."
+      ],
+      "stack": [
+        { "name": "TypeScript", "url": "https://www.typescriptlang.org/" },
+        { "name": "React", "url": "https://react.dev/" },
+        { "name": "Vitest", "url": "https://vitest.dev/" },
+        { "name": "Playwright", "url": "https://playwright.dev/" },
+        { "name": "npm", "url": "https://www.npmjs.com/package/feedtack" }
+      ]
+    },
+    {
+      "id": "barterboo",
+      "featured": true,
+      "name": "Barterboo",
+      "role": "Creator",
+      "links": [
+        { "label": "Repo", "url": "https://github.com/trillium/barter" },
+        { "label": "Live Site", "url": "https://barterboo.com" }
+      ],
+      "description": [
+        "A platform where professionals exchange services without money changing hands. Time is the currency — give an hour, earn an hour. Supports direct swaps, multi-party trade rings, vouches, and location-aware scheduling."
+      ],
+      "stack": [
+        { "name": "TypeScript", "url": "https://www.typescriptlang.org/" },
+        { "name": "NextJs", "url": "https://nextjs.org/" },
+        { "name": "Supabase", "url": "https://supabase.com/" },
+        { "name": "Tailwind.css", "url": "https://tailwindcss.com/" },
+        { "name": "Bun", "url": "https://bun.sh/" }
+      ]
+    },
+    {
+      "id": "parlay",
+      "featured": false,
       "name": "Parlay",
       "role": "Creator",
       "links": [
@@ -41,7 +60,7 @@
     },
     {
       "id": "awesome-talon",
-      "featured": true,
+      "featured": false,
       "name": "Awesome Talon",
       "role": "Creator",
       "links": [
@@ -59,7 +78,7 @@
     },
     {
       "id": "zed-cursorless",
-      "featured": true,
+      "featured": false,
       "name": "Zed × Cursorless",
       "role": "Systems Integration",
       "links": [
@@ -78,27 +97,26 @@
     {
       "id": "trillium-massage",
       "featured": true,
-      "name": "Trillium Massage",
+      "name": "Trillium Massage — Booking Platform",
       "role": "Creator",
       "links": [
-        { "label": "Repo", "url": "https://github.com/trillium/massage" },
+        { "label": "Repo", "url": "https://github.com/trillium/www-massage/" },
         { "label": "Live Site", "url": "https://trilliummassage.la/" }
       ],
       "image": {
-        "alt": "Trillium Massage site screenshot",
+        "alt": "Trillium Massage booking platform",
         "light": "https://github.com/trillium/trillium/assets/5898009/83519a1b-86fc-4662-ae97-bd37af78f2e9",
         "dark": "https://github.com/trillium/trillium/assets/5898009/2953e699-1f0d-4041-bb04-1ded74260e64",
         "href": "https://trilliummassage.la/"
       },
       "description": [
-        "A scheduling tool built in TypeScript that lets clients book appointments with a service provider, coach, or business owner. Integrates with the Google Calendar API and Gmail API for up-to-date booking information, and works for both in-person and online meetings — a simpler, more customizable Calendly alternative."
+        "A self-hosted booking platform with Google Calendar and Gmail API integration — handles in-person and online appointments for a real service business. A simpler, fully customizable alternative to Calendly."
       ],
       "stack": [
         { "name": "NextJs", "url": "https://nextjs.org/" },
         { "name": "TypeScript", "url": "https://www.typescriptlang.org/" },
         { "name": "Tailwind.css", "url": "https://tailwindcss.com/" },
-        { "name": "Vercel", "url": "https://vercel.com/" },
-        { "name": "Redux", "url": "https://redux.js.org/" }
+        { "name": "Vercel", "url": "https://vercel.com/" }
       ]
     },
     {
