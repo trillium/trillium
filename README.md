@@ -43,6 +43,8 @@ To view my portfolio or explore my projects, visit [trilliumsmith.com](https://t
 
 ## Projects
 
+<!-- PROJECT-LIST:START -->
+
 <h3 align="center">
  <strong>feedtack</strong> | <a href="https://github.com/trillium/feedtack">Repo</a> | <a href="https://www.npmjs.com/package/feedtack">npm</a>
 </h3>
@@ -67,19 +69,34 @@ _Stack_: [TypeScript](https://www.typescriptlang.org/) | [NextJs](https://nextjs
  <strong>Trillium Massage — Booking Platform</strong> | <a href="https://github.com/trillium/www-massage/">Repo</a> | <a href="https://trilliummassage.la/">Live Site</a>
 </h3>
 
+
 <div align="center">
-    <a href="https://trilliummassage.la/">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github.com/trillium/trillium/assets/5898009/2953e699-1f0d-4041-bb04-1ded74260e64">
-        <img width="561" alt="Trillium Massage booking platform" src="https://github.com/trillium/trillium/assets/5898009/83519a1b-86fc-4662-ae97-bd37af78f2e9">
-      </picture>
-  </a>
+<a href="https://trilliummassage.la/">
+ <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/trillium/trillium/assets/5898009/2953e699-1f0d-4041-bb04-1ded74260e64">
+  <img width="561" alt="Trillium Massage booking platform" src="https://github.com/trillium/trillium/assets/5898009/83519a1b-86fc-4662-ae97-bd37af78f2e9">
+ </picture>
+</a>
 </div>
+
 
 A self-hosted booking platform with Google Calendar and Gmail API integration — handles in-person and online appointments for a real service business. A simpler, fully customizable alternative to Calendly.
 
 _Stack_: [NextJs](https://nextjs.org/) | [TypeScript](https://www.typescriptlang.org/) | [Tailwind.css](https://tailwindcss.com/) | [Vercel](https://vercel.com/)
 
+<!-- PROJECT-LIST:END -->
+
+## 📝 Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+- [Brain: Beads as a domain-based task store](https://trilliumsmith.com/blog/brain-beads-as-a-domain-based-task-store) (2026-10-22)
+- [ChatGPT Voice as a Way to Think Through Software Development Work](https://trilliumsmith.com/blog/bringing-voice-to-more-of-the-software-development-stack) (2026-09-17)
+- [Parlay: Voice-First Agent Orchestration](https://trilliumsmith.com/blog/parlay-a-chat-server-for-your-ai-agents) (2026-08-16)
+- [Accessible software is better for everybody](https://trilliumsmith.com/blog/accessible-software-is-better-for-everybody) (2026-07-24)
+- [Building a Calendar-Integrated Modern Booking Platform](https://trilliumsmith.com/blog/trillium-massage) (2025-09-19)
+<!-- BLOG-POST-LIST:END -->
+
+Read more on [trilliumsmith.com/blog](https://trilliumsmith.com/blog) or see [the full list →](./BLOG.md)
 
 ## 🚣 Rowing
 

@@ -2,6 +2,14 @@
 
 > Auto-synced from [trilliumsmith.com](https://trilliumsmith.com)
 
+- **[Brain: Beads as a domain-based task store](https://trilliumsmith.com/blog/brain-beads-as-a-domain-based-task-store)** (2026-10-22)
+  - One database, many named stores: an extension of beads I have used for 7 months as a personal information tracker for agent based records.
+  - Tags: beads, ai-agents, brain, tooling, knowledge
+
+- **[ChatGPT Voice as a Way to Think Through Software Development Work](https://trilliumsmith.com/blog/bringing-voice-to-more-of-the-software-development-stack)** (2026-09-17)
+  - This week's experiment: ChatGPT Voice as a way to think through software development work — with MCP access to a durable store so a conversation becomes the layer between a loosely formed idea and the systems that act on it.
+  - Tags: voice, ai-agents, mcp, beads, tooling
+
 - **[Parlay: Voice-First Agent Orchestration](https://trilliumsmith.com/blog/parlay-a-chat-server-for-your-ai-agents)** (2026-08-16)
   - Parlay is a small event-driven command server for AI agents — voice-first input, a message bus, and event-driven spawning. Here is what it is, why I built it, and how to get started.
   - Tags: parlay, ai-agents, voice, chat, tooling
@@ -34,12 +42,4 @@
   - A lightweight, serverless web app designed to make keyword tracking effortless and shareable for content writers.
   - Tags: productivity, web-apps, tools, automation
 
-- **[Wakey Wakey!](https://trilliumsmith.com/blog/wakey-wakey)** (2024-02-02)
-  - Having fun with waking up Talon Voice
-  - Tags: Talon Voice
-
-- **[Cellphone as Trackpad for Talon Voice](https://trilliumsmith.com/blog/remote-desktop-with-cellphone)** (2021-01-02)
-  - Use your cellphone as a trackpad when in conjunction with Talon Voice
-  - Tags: Talon Voice, Remote Desktop
-
-[View all 10 blog posts →](https://trilliumsmith.com/blog)
+[View all 12 blog posts →](https://trilliumsmith.com/blog)
